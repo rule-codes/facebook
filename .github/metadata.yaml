@@ -1,7 +1,0 @@
-# .github/metadata.yaml
-description: "Shared root namespace for Facebook documents."
-homepage: "https://rule.codes"
-readme:
-  family: E
-embedded-target: Facebook
-class: standard
